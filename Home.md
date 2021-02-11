@@ -8,8 +8,6 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 * Tutorial 3: [Catalog Content](https://docs.magento.com/m2/ee/user_guide/cms/page-builder-tutorial3-catalog-content.html)
 
 # Roadmap
-## Core Team Roadmap
-Page Builder core team is focusing on enhancing Page Builder offering as a framework and building a strong ground base for extending it with new content types:
 
 **Phase 1** - Layout Optimization for Mobile Devices 
 1. ![](https://commons.wikimedia.org/wiki/File:Check_green_icon.svg)[Full Screen only Page Builder mode](https://github.com/magento/magento2-page-builder/milestone/1): discontinue Page Builder editing inside the Admin Panel forms
@@ -22,17 +20,4 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 * Content preview on different viewports with all storefront styles applied before saving changes
 * Saving unpublished changes as draft 
 * Share link to draft page with colleagues to get approval
-
-## Community Roadmap 
-Community can help with addressing the most critical issues that complicate Page Builder adoption and increase number of content types available out of the box.
-
-**Phase 1** - Address issues that affect content migrated from Magento WYSIWYG to Page Builder 
-* Eliminate Row wrapper that breaks migrated into Page Builder content 
-* No default Row in Page Builder content 
-
-**Phase 2** - Extend Page Builder with new content types 
-* Menu content type
-* Slider as a container for other content types
-* Banner with multiple links
-* Images lazy loading 
 
