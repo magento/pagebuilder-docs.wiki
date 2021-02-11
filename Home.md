@@ -10,10 +10,10 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 # Roadmap
 
 **Phase 1** - Layout Optimization for Mobile Devices 
-1. ![](https://commons.wikimedia.org/wiki/File:Check_green_icon.svg)[Full Screen only Page Builder mode](https://github.com/magento/magento2-page-builder/milestone/1): discontinue Page Builder editing inside the Admin Panel forms
-2. [New Application Frame for Page Builder](https://github.com/magento/magento2-page-builder/milestone/2): update Page Builder application frame to accommodate authoring for mobile experience
-3. [Columns layout optimization](https://github.com/magento/magento2-page-builder/milestone/3): enable new content layout options that required for mobile authoring
-4. Column grid layout optimization for different viewports:allow business user to switch between viewports an adjust layout for each viewport separately 
+
+1. [New Application Frame for Page Builder](https://github.com/magento/magento2-page-builder/milestone/2): update Page Builder application frame to accommodate authoring for mobile experience
+2. [Columns layout optimization](https://github.com/magento/magento2-page-builder/milestone/3): enable new content layout options that required for mobile authoring
+3. Column grid layout optimization for different viewports:allow business user to switch between viewports an adjust layout for each viewport separately 
 
 
 **Phase 2** - Content Preview on desktop and mobile devices  
