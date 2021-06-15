@@ -22,7 +22,7 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 * Saving unpublished changes as draft 
 * Share link to draft page with colleagues to get approval
 
-** Phase 3** - Shoppable Content
+**Phase 3** - Shoppable Content
 * Hotspots on images 
 * Lookbooks
 
