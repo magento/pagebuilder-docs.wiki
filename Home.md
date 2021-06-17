@@ -26,3 +26,7 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 * Hotspots on images 
 * Lookbooks
 
+**Phase 4** - Advanced Editing
+* New layouts with CSS Grid (replacing FlexBox)
+* New background options (Zoom in/out, gradient)
+
